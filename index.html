@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Simple Tailwind Website</title>
+  </head>
+  <body>
+    <nav class="w-100% bg-white-500 shadow-md">
+      <div class="container mx-auto flex justify-between items-center p-4">
+        <div class="logo">
+          <h1 class="text-2xl md:text-5xl font-bold text-green-600">D</h1>
+        </div>
+        <ul class="flex space-x-6 items-center">
+          <li class="">
+            <a class="text-gray-700 hover:text-green-500">Services</a>
+          </li>
+          <li class="">
+            <button
+              class="px-4 py-2 bg-green-600 text-white hover:text-green-600 hover:bg-white rounded-lg"
+            >
+              <a href="">Get started</a>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </nav>
+    <section
+      class="flex h-screen max-h-[900px] w-100% justify-center items-center bg-green-500 text-center"
+    >
+      <div class="text-white">
+        <h1 class="text-2xl md:text-4xl lg:text-6xl font-bold text-white">
+          Welcome To our Landing Page
+        </h1>
+        <p class="mt-4 text-2lg md:text-4lg">
+          Discover amazing features and solutions tailored for you.
+        </p>
+        <button
+          class="px-4 py-3 mt-6 inline-block bg-white hover:bg-gray-200 text-green-600 rounded-lg shadow-md"
+        >
+          Learn more
+        </button>
+      </div>
+    </section>
+    <!-- card -->
+    <section class="py-16 bg-gray-300 mx-auto ">
+      <h1 class="text-2xl md:text-5xl font-bold text-center mb-10">
+        Our Services
+      </h1>
+      <div class="container px-4 mx-auto flex md:flex-row flex-col items-center justify-center text-center">
+        <div class="wed-dev bg-white p-5 m-4 rounded-lg shadow">
+          <img class="h-20 w-20 mx-auto  mb-4 rounded-full" src="./img/images (10).jpeg" alt="" />
+           <h1 class="text-xl font-bold text-center">Web Development</h1>
+          <p class="mt-2 text-gray-700">Build mordern and responsive websites with ease</p>
+        </div>
+        <div class="ui-ux bg-white p-5 m-4 rounded-lg shadow">
+          <img class="h-20 w-20 mx-auto mb-4 rounded-full" src="./img/images (11).jpeg" alt="" />
+          <h1 class="text-xl font-bold text-center">UI-UX Design</h1>
+          <p class="mt-2 text-gray-700">Create visual appealing and user friendly designs</p>
+        </div>
+        <div class="data-analysis bg-white p-5 m-4 rounded-lg shadow">
+          <img class="h-20 w-20 mx-auto mb-4 rounded-full" src="./img/images (9).jpeg" alt="" />
+          <h1 class="text-xl font-bold text-center">Data Analysis</h1>
+          <p class="mt-2 text-gray-700">Analyse and visualize data for better insights</p>
+        </div>
+      </div>
+    </section>
+    <footer class="bg-green-800 text-center text-white p-5">
+      <p>@2025 B. All Rights Reserved</p>
+    </footer>
+  </body>
+</html>
